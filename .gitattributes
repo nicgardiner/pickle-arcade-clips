@@ -1,0 +1,4 @@
+# Clips are byte-pinned by sha256 in the Dub Club manifest. Never let git
+# apply eol/text conversion to them — a single rewritten byte breaks every
+# install's integrity check.
+*.webm binary -text -diff
